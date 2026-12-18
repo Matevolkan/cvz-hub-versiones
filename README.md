@@ -1,6 +1,6 @@
 # CVZ Hub · versiones
 
-Aquí solo se publican los instaladores de CVZ Hub (sin código ni datos de la empresa).
+Aquí solo se publican los instaladores de CVZ Hub.
 La app revisa este repositorio al abrir y, si hay una versión nueva, ofrece instalarla.
 
 - Descargar la última versión: pestaña **Releases** → el archivo `CVZ-Hub_..._x64-setup.exe`.
